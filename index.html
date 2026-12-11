@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#192a24" />
+    <title>Spice Arena · Restaurant workspace</title>
+  </head>
+  <body>
+    <div class="shell">
+      <aside id="side"></aside>
+      <div class="screenShade" onclick="document.body.classList.remove('navOpen')"></div>
+      <section>
+        <header class="topbar" id="top"></header>
+        <main id="main"></main>
+      </section>
+    </div>
+    <dialog id="modal"></dialog>
+    <div id="toast" aria-live="polite" class="toast"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
